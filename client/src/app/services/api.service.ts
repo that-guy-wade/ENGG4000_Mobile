@@ -9,7 +9,7 @@ export type CreateDataInput = {
   id?: string | null;
   values: Array<number | null>;
   time: string;
-  dataSessionId: string;
+  sessionID: string;
 };
 
 export type CreateSessionInput = {
@@ -74,7 +74,7 @@ export type DeleteSessionInput = {
 
 export type ModelDataConditionInput = {
   sessionID?: ModelIDInput | null;
-  value?: ModelIntInput | null;
+  values?: ModelIntInput | null;
   time?: ModelStringInput | null;
   and?: Array<ModelDataConditionInput | null> | null;
   or?: Array<ModelDataConditionInput | null> | null;
@@ -112,7 +112,7 @@ export type ModelIntInput = {
 export type UpdateDataInput = {
   id: string;
   sessionID?: string | null;
-  value?: Array<number | null> | null;
+  values?: Array<number | null> | null;
   time?: string | null;
 };
 
@@ -155,7 +155,7 @@ export type ModelSessionFilterInput = {
 export type ModelDataFilterInput = {
   id?: ModelIDInput | null;
   sessionID?: ModelIDInput | null;
-  value?: ModelIntInput | null;
+  values?: ModelIntInput | null;
   time?: ModelStringInput | null;
   and?: Array<ModelDataFilterInput | null> | null;
   or?: Array<ModelDataFilterInput | null> | null;
@@ -180,7 +180,7 @@ export type BatchAddDataMutation = {
   __typename: "Data";
   id: string;
   sessionID: string;
-  value: Array<number | null>;
+  values: Array<number | null>;
   time: string;
 };
 
@@ -188,7 +188,7 @@ export type BatchDeleteDataMutation = {
   __typename: "Data";
   id: string;
   sessionID: string;
-  value: Array<number | null>;
+  values: Array<number | null>;
   time: string;
 };
 
@@ -238,7 +238,7 @@ export type CreateDataMutation = {
   __typename: "Data";
   id: string;
   sessionID: string;
-  value: Array<number | null>;
+  values: Array<number | null>;
   time: string;
 };
 
@@ -246,7 +246,7 @@ export type UpdateDataMutation = {
   __typename: "Data";
   id: string;
   sessionID: string;
-  value: Array<number | null>;
+  values: Array<number | null>;
   time: string;
 };
 
@@ -254,7 +254,7 @@ export type DeleteDataMutation = {
   __typename: "Data";
   id: string;
   sessionID: string;
-  value: Array<number | null>;
+  values: Array<number | null>;
   time: string;
 };
 
@@ -307,7 +307,7 @@ export type GetDataQuery = {
   __typename: "Data";
   id: string;
   sessionID: string;
-  value: Array<number | null>;
+  values: Array<number | null>;
   time: string;
 };
 
@@ -317,7 +317,7 @@ export type ListDatasQuery = {
     __typename: "Data";
     id: string;
     sessionID: string;
-    value: Array<number | null>;
+    values: Array<number | null>;
     time: string;
   } | null> | null;
   nextToken: string | null;
@@ -347,7 +347,7 @@ export type DataBySessionIdQuery = {
     __typename: "Data";
     id: string;
     sessionID: string;
-    value: Array<number | null>;
+    values: Array<number | null>;
     time: string;
   } | null> | null;
   nextToken: string | null;
@@ -410,7 +410,7 @@ export type OnCreateDataSubscription = {
   __typename: "Data";
   id: string;
   sessionID: string;
-  value: Array<number | null>;
+  values: Array<number | null>;
   time: string;
 };
 
@@ -418,7 +418,7 @@ export type OnUpdateDataSubscription = {
   __typename: "Data";
   id: string;
   sessionID: string;
-  value: Array<number | null>;
+  values: Array<number | null>;
   time: string;
 };
 
@@ -426,7 +426,7 @@ export type OnDeleteDataSubscription = {
   __typename: "Data";
   id: string;
   sessionID: string;
-  value: Array<number | null>;
+  values: Array<number | null>;
   time: string;
 };
 
@@ -463,7 +463,7 @@ export class APIService {
           __typename
           id
           sessionID
-          value
+          values
           time
         }
       }`;
@@ -484,7 +484,7 @@ export class APIService {
           __typename
           id
           sessionID
-          value
+          values
           time
         }
       }`;
@@ -596,7 +596,7 @@ export class APIService {
           __typename
           id
           sessionID
-          value
+          values
           time
         }
       }`;
@@ -620,7 +620,7 @@ export class APIService {
           __typename
           id
           sessionID
-          value
+          values
           time
         }
       }`;
@@ -644,7 +644,7 @@ export class APIService {
           __typename
           id
           sessionID
-          value
+          values
           time
         }
       }`;
@@ -789,7 +789,7 @@ export class APIService {
           __typename
           id
           sessionID
-          value
+          values
           time
         }
       }`;
@@ -813,7 +813,7 @@ export class APIService {
             __typename
             id
             sessionID
-            value
+            values
             time
           }
           nextToken
@@ -897,7 +897,7 @@ export class APIService {
             __typename
             id
             sessionID
-            value
+            values
             time
           }
           nextToken
@@ -1037,7 +1037,7 @@ export class APIService {
           __typename
           id
           sessionID
-          value
+          values
           time
         }
       }`
@@ -1051,7 +1051,7 @@ export class APIService {
           __typename
           id
           sessionID
-          value
+          values
           time
         }
       }`
@@ -1065,7 +1065,7 @@ export class APIService {
           __typename
           id
           sessionID
-          value
+          values
           time
         }
       }`
